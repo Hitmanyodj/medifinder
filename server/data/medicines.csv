@@ -1,0 +1,201 @@
+medicine_id,medicine_name,generic_name,dosage_form,strength,category,prescription_type
+1,Paracetamol 500 mg,Paracetamol,Tablet,500 mg,Pain relief / fever,OTC
+2,Ibuprofen 200 mg,Ibuprofen,Tablet,200 mg,Pain relief / inflammation,OTC
+3,Cetirizine 10 mg,Cetirizine,Tablet,10 mg,Allergy relief,OTC
+4,Loratadine 10 mg,Loratadine,Tablet,10 mg,Allergy relief,OTC
+5,ORS Sachet,Oral Rehydration Salts,Powder,21 g sachet,Rehydration,OTC
+6,Vitamin C 500 mg,Ascorbic Acid,Tablet,500 mg,Vitamin supplement,OTC
+7,Vitamin D3 1000 IU,Cholecalciferol,Tablet,1000 IU,Vitamin supplement,OTC
+8,Calcium 500 mg,Calcium Carbonate,Tablet,500 mg,Mineral supplement,OTC
+9,Antacid Chewable,Calcium Carbonate + Magnesium,Chewable tablet,500 mg + 250 mg,Acidity relief,OTC
+10,Omeprazole 20 mg,Omeprazole,Capsule,20 mg,Acid reflux,Prescription
+11,Pantoprazole 40 mg,Pantoprazole,Tablet,40 mg,Acid reflux,Prescription
+12,Cough Syrup,Dextromethorphan,Syrup,10 mg/5 ml,Cough relief,OTC
+13,Saline Nasal Spray,Sodium Chloride,Nasal spray,0.65%,Nasal care,OTC
+14,Throat Lozenges,Amylmetacresol + Dichlorobenzyl Alcohol,Lozenge,standard,Sore throat relief,OTC
+15,Azithromycin 500 mg,Azithromycin,Tablet,500 mg,Antibiotic,Prescription
+16,Amoxicillin 500 mg,Amoxicillin,Capsule,500 mg,Antibiotic,Prescription
+17,Metformin 500 mg,Metformin,Tablet,500 mg,Blood glucose management,Prescription
+18,Amlodipine 5 mg,Amlodipine,Tablet,5 mg,Blood pressure management,Prescription
+19,Atorvastatin 10 mg,Atorvastatin,Tablet,10 mg,Cholesterol management,Prescription
+20,Losartan 50 mg,Losartan,Tablet,50 mg,Blood pressure management,Prescription
+21,ORS Ready-to-Drink,Oral Rehydration Solution,Liquid,200 ml,Rehydration,OTC
+22,Loperamide 2 mg,Loperamide,Capsule,2 mg,Diarrhoea symptom relief,OTC
+23,Dicyclomine 10 mg,Dicyclomine,Tablet,10 mg,Antispasmodic,Prescription
+24,Domperidone 10 mg,Domperidone,Tablet,10 mg,Nausea symptom relief,Prescription
+25,Ondansetron 4 mg,Ondansetron,Tablet,4 mg,Nausea symptom relief,Prescription
+26,Multivitamin Tablets,Multivitamin blend,Tablet,standard,Vitamin supplement,OTC
+27,Iron + Folic Acid,Ferrous Fumarate + Folic Acid,Tablet,standard,Iron supplement,OTC
+28,Zinc 20 mg,Zinc Sulphate,Tablet,20 mg,Mineral supplement,OTC
+29,Electrolyte Powder,Electrolyte blend,Powder,single sachet,Rehydration,OTC
+30,Diclofenac Gel 1%,Diclofenac,Gel,1%,Topical pain relief,OTC
+31,Antiseptic Liquid,Chlorhexidine,Liquid,0.2%,Antiseptic,OTC
+32,Povidone-Iodine Ointment,Povidone-Iodine,Ointment,5%,Antiseptic,OTC
+33,Adhesive Bandages,Medical dressing,Bandage,pack of 10,First aid,OTC
+34,Sterile Gauze Pads,Medical dressing,Dressing,10 cm x 10 cm,First aid,OTC
+35,Cotton Roll,Absorbent cotton,Cotton,100 g,First aid,OTC
+36,Digital Thermometer,Medical device,Device,1 unit,Temperature measurement,OTC
+37,Pulse Oximeter,Medical device,Device,1 unit,Oxygen saturation measurement,OTC
+38,Disposable Face Masks,Protective equipment,Mask,pack of 10,Personal protection,OTC
+39,Hand Sanitizer,Alcohol-based sanitizer,Gel,100 ml,Hygiene,OTC
+40,Glucose Test Strips,Diagnostic strips,Test strip,pack of 25,Blood glucose testing,OTC
+41,Insulin Syringes,Medical device,Syringe,pack of 10,Diabetes care,OTC
+42,Wound Wash Saline,Sodium Chloride,Solution,100 ml,Wound cleaning,OTC
+43,Artificial Tears,Carboxymethylcellulose,Eye drops,0.5%,Eye lubrication,OTC
+44,Lubricating Eye Ointment,Petrolatum + Mineral Oil,Ointment,standard,Eye lubrication,OTC
+45,Clotrimazole 1% Cream,Clotrimazole,Cream,1%,Antifungal,OTC
+46,Terbinafine 1% Cream,Terbinafine,Cream,1%,Antifungal,OTC
+47,Calamine Lotion,Calamine,Lotion,standard,Skin soothing,OTC
+48,Hydrocortisone 1% Cream,Hydrocortisone,Cream,1%,Skin inflammation relief,OTC
+49,Mupirocin 2% Ointment,Mupirocin,Ointment,2%,Topical antibiotic,Prescription
+50,Folic Acid 5 mg,Folic Acid,Tablet,5 mg,Vitamin supplement,Prescription
+51,Levothyroxine 50 mcg,Levothyroxine,Tablet,50 mcg,Thyroid hormone replacement,Prescription
+52,Montelukast 10 mg,Montelukast,Tablet,10 mg,Allergy / asthma management,Prescription
+53,Salbutamol Inhaler,Salbutamol,Inhaler,100 mcg/puff,Bronchodilator,Prescription
+54,Budesonide Inhaler,Budesonide,Inhaler,200 mcg/puff,Airway inflammation management,Prescription
+55,Pregabalin 75 mg,Pregabalin,Capsule,75 mg,Neuropathic pain management,Prescription
+56,Sertraline 50 mg,Sertraline,Tablet,50 mg,Mental health treatment,Prescription
+57,Melatonin 3 mg,Melatonin,Tablet,3 mg,Sleep support,OTC
+58,Dextrose Powder,Dextrose,Powder,100 g,Glucose supplement,OTC
+59,Baby Diaper Rash Cream,Zinc Oxide,Cream,10%,Skin barrier care,OTC
+60,Baby Saline Drops,Sodium Chloride,Nasal drops,0.65%,Nasal care,OTC
+61,Pregnancy Test Kit,Urine hCG test,Test kit,1 test,Home diagnostic,OTC
+62,Vitamin B12 1000 mcg,Methylcobalamin,Tablet,1000 mcg,Vitamin supplement,OTC
+63,Paracetamol 650 mg,Paracetamol,Tablet,650 mg,Pain relief / fever,OTC
+64,Ibuprofen 400 mg,Ibuprofen,Tablet,400 mg,Pain relief / inflammation,OTC
+65,Aceclofenac 100 mg,Aceclofenac,Tablet,100 mg,Pain relief / inflammation,Prescription
+66,Diclofenac Sodium 50 mg,Diclofenac Sodium,Tablet,50 mg,Pain relief / inflammation,Prescription
+67,Diclofenac SR 75 mg,Diclofenac Sodium,Sustained-release tablet,75 mg,Pain relief / inflammation,Prescription
+68,Nimesulide 100 mg,Nimesulide,Tablet,100 mg,Pain relief / fever,Prescription
+69,Tramadol 50 mg,Tramadol,Capsule,50 mg,Moderate to severe pain,Prescription
+70,Cefixime 200 mg,Cefixime,Tablet,200 mg,Antibiotic,Prescription
+71,Cefuroxime 250 mg,Cefuroxime,Tablet,250 mg,Antibiotic,Prescription
+72,Cefpodoxime 200 mg,Cefpodoxime,Tablet,200 mg,Antibiotic,Prescription
+73,Ciprofloxacin 500 mg,Ciprofloxacin,Tablet,500 mg,Antibiotic,Prescription
+74,Doxycycline 100 mg,Doxycycline,Capsule,100 mg,Antibiotic,Prescription
+75,Amoxicillin + Clavulanic Acid 625 mg,Amoxicillin + Clavulanic Acid,Tablet,625 mg,Antibiotic,Prescription
+76,Clindamycin 300 mg,Clindamycin,Capsule,300 mg,Antibiotic,Prescription
+77,Metronidazole 400 mg,Metronidazole,Tablet,400 mg,Antibiotic / Antiprotozoal,Prescription
+78,Fluconazole 150 mg,Fluconazole,Capsule,150 mg,Antifungal,Prescription
+79,Levocetirizine 5 mg,Levocetirizine,Tablet,5 mg,Allergy relief,OTC
+80,Fexofenadine 120 mg,Fexofenadine,Tablet,120 mg,Allergy relief,OTC
+81,Montelukast + Levocetirizine,Montelukast + Levocetirizine,Tablet,10 mg + 5 mg,Allergy / asthma management,Prescription
+82,Ambroxol 30 mg,Ambroxol,Tablet,30 mg,Cough / mucolytic,OTC
+83,Bromhexine 8 mg,Bromhexine,Tablet,8 mg,Cough / mucolytic,OTC
+84,Levosalbutamol + Ambroxol Syrup,Levosalbutamol + Ambroxol,Syrup,1 mg + 15 mg per 5 ml,Cough / bronchodilator,Prescription
+85,Levosalbutamol Inhaler,Levosalbutamol,Inhaler,50 mcg/puff,Bronchodilator,Prescription
+86,Ipratropium Inhaler,Ipratropium Bromide,Inhaler,20 mcg/puff,Bronchodilator,Prescription
+87,Metformin 850 mg,Metformin,Tablet,850 mg,Blood glucose management,Prescription
+88,Metformin 1000 mg,Metformin,Tablet,1000 mg,Blood glucose management,Prescription
+89,Glimepiride 1 mg,Glimepiride,Tablet,1 mg,Blood glucose management,Prescription
+90,Glimepiride 2 mg,Glimepiride,Tablet,2 mg,Blood glucose management,Prescription
+91,Sitagliptin 50 mg,Sitagliptin,Tablet,50 mg,Blood glucose management,Prescription
+92,Voglibose 0.3 mg,Voglibose,Tablet,0.3 mg,Blood glucose management,Prescription
+93,Telmisartan 40 mg,Telmisartan,Tablet,40 mg,Blood pressure management,Prescription
+94,Telmisartan 80 mg,Telmisartan,Tablet,80 mg,Blood pressure management,Prescription
+95,Ramipril 5 mg,Ramipril,Capsule,5 mg,Blood pressure management,Prescription
+96,Olmesartan 20 mg,Olmesartan,Tablet,20 mg,Blood pressure management,Prescription
+97,Bisoprolol 5 mg,Bisoprolol,Tablet,5 mg,Blood pressure / heart rate management,Prescription
+98,Carvedilol 6.25 mg,Carvedilol,Tablet,6.25 mg,Blood pressure / heart failure,Prescription
+99,Furosemide 40 mg,Furosemide,Tablet,40 mg,Diuretic,Prescription
+100,Spironolactone 25 mg,Spironolactone,Tablet,25 mg,Diuretic,Prescription
+101,Atorvastatin 20 mg,Atorvastatin,Tablet,20 mg,Cholesterol management,Prescription
+102,Atorvastatin 40 mg,Atorvastatin,Tablet,40 mg,Cholesterol management,Prescription
+103,Rosuvastatin 10 mg,Rosuvastatin,Tablet,10 mg,Cholesterol management,Prescription
+104,Clopidogrel 75 mg,Clopidogrel,Tablet,75 mg,Antiplatelet,Prescription
+105,Aspirin 75 mg,Aspirin,Tablet,75 mg,Antiplatelet / pain relief,OTC
+106,Aspirin 150 mg,Aspirin,Tablet,150 mg,Antiplatelet,Prescription
+107,Levothyroxine 25 mcg,Levothyroxine,Tablet,25 mcg,Thyroid hormone replacement,Prescription
+108,Levothyroxine 100 mcg,Levothyroxine,Tablet,100 mcg,Thyroid hormone replacement,Prescription
+109,Carbimazole 5 mg,Carbimazole,Tablet,5 mg,Thyroid management,Prescription
+110,Pantoprazole 20 mg,Pantoprazole,Tablet,20 mg,Acid reflux,Prescription
+111,Pantoprazole + Domperidone,Pantoprazole + Domperidone,Capsule,40 mg + 10 mg,Acid reflux / nausea,Prescription
+112,Rabeprazole 20 mg,Rabeprazole,Tablet,20 mg,Acid reflux,Prescription
+113,Esomeprazole 40 mg,Esomeprazole,Capsule,40 mg,Acid reflux,Prescription
+114,Famotidine 40 mg,Famotidine,Tablet,40 mg,Acidity relief,OTC
+115,Metoclopramide 10 mg,Metoclopramide,Tablet,10 mg,Nausea symptom relief,Prescription
+116,Ranitidine 150 mg,Ranitidine,Tablet,150 mg,Acidity relief,OTC
+117,Ondansetron 8 mg,Ondansetron,Tablet,8 mg,Nausea symptom relief,Prescription
+118,Bisacodyl 5 mg,Bisacodyl,Tablet,5 mg,Constipation relief,OTC
+119,Lactulose Syrup,Lactulose,Syrup,10 g/15 ml,Constipation relief,OTC
+120,Pregabalin 150 mg,Pregabalin,Capsule,150 mg,Neuropathic pain management,Prescription
+121,Gabapentin 300 mg,Gabapentin,Capsule,300 mg,Neuropathic pain management,Prescription
+122,Amitriptyline 10 mg,Amitriptyline,Tablet,10 mg,Mental health / nerve pain,Prescription
+123,Escitalopram 10 mg,Escitalopram,Tablet,10 mg,Mental health treatment,Prescription
+124,Alprazolam 0.25 mg,Alprazolam,Tablet,0.25 mg,Anxiety management,Prescription
+125,Clonazepam 0.5 mg,Clonazepam,Tablet,0.5 mg,Anxiety / seizure management,Prescription
+126,Doxylamine 10 mg + Pyridoxine,Doxylamine + Pyridoxine,Tablet,10 mg + 10 mg,Nausea in pregnancy,Prescription
+127,Aceclofenac + Paracetamol,Aceclofenac + Paracetamol,Tablet,100 mg + 325 mg,Pain relief / fever,Prescription
+128,Ibuprofen + Paracetamol,Ibuprofen + Paracetamol,Tablet,400 mg + 325 mg,Pain relief / fever,OTC
+129,Diclofenac + Paracetamol,Diclofenac + Paracetamol,Tablet,50 mg + 500 mg,Pain relief / fever,Prescription
+130,Vitamin B Complex,Vitamin B Complex,Tablet,standard,Vitamin supplement,OTC
+131,Vitamin E 400 IU,Tocopherol,Capsule,400 IU,Vitamin supplement,OTC
+132,Omega-3 Fatty Acids 1000 mg,Omega-3 Fatty Acids,Capsule,1000 mg,Cardiovascular support,OTC
+133,Biotin 10 mg,Biotin,Tablet,10 mg,Hair and nail health,OTC
+134,Calcium + Vitamin D3,Calcium Carbonate + Cholecalciferol,Tablet,500 mg + 250 IU,Bone health,OTC
+135,Ferrous Ascorbate 100 mg,Ferrous Ascorbate,Tablet,100 mg,Iron supplement,Prescription
+136,Magnesium 250 mg,Magnesium Oxide,Tablet,250 mg,Mineral supplement,OTC
+137,Zinc + Vitamin C,Zinc + Ascorbic Acid,Tablet,10 mg + 500 mg,Immune support,OTC
+138,Betamethasone + Clotrimazole Cream,Betamethasone + Clotrimazole,Cream,0.1% + 1%,Antifungal / anti-inflammatory,Prescription
+139,Mometasone Cream 0.1%,Mometasone Furoate,Cream,0.1%,Skin inflammation relief,Prescription
+140,Adapalene Gel 0.1%,Adapalene,Gel,0.1%,Acne treatment,Prescription
+141,Benzoyl Peroxide 2.5% Gel,Benzoyl Peroxide,Gel,2.5%,Acne treatment,OTC
+142,Tretinoin Cream 0.025%,Tretinoin,Cream,0.025%,Acne / skin treatment,Prescription
+143,Silver Sulfadiazine Cream 1%,Silver Sulfadiazine,Cream,1%,Burn / wound care,Prescription
+144,Ofloxacin Eye Drops 0.3%,Ofloxacin,Eye drops,0.3%,Eye infection,Prescription
+145,Moxifloxacin Eye Drops 0.5%,Moxifloxacin,Eye drops,0.5%,Eye infection,Prescription
+146,Ciprofloxacin Eye Drops 0.3%,Ciprofloxacin,Eye drops,0.3%,Eye infection,Prescription
+147,Naphazoline Eye Drops,Naphazoline,Eye drops,0.012%,Eye redness relief,OTC
+148,Ear Drops Cipro + Dexa,Ciprofloxacin + Dexamethasone,Ear drops,0.3% + 0.1%,Ear infection,Prescription
+149,Clotrimazole Vaginal Tablet,Clotrimazole,Vaginal tablet,100 mg,Antifungal,OTC
+150,Emergency Contraceptive Pill,Levonorgestrel,Tablet,1.5 mg,Emergency contraception,OTC
+151,Oral Contraceptive Pill,Ethinyl Estradiol + Levonorgestrel,Tablet,0.03 mg + 0.15 mg,Contraception,Prescription
+152,Tranexamic Acid 500 mg,Tranexamic Acid,Tablet,500 mg,Bleeding management,Prescription
+153,Mefenamic Acid 500 mg,Mefenamic Acid,Capsule,500 mg,Pain relief / dysmenorrhoea,Prescription
+154,Norethisterone 5 mg,Norethisterone,Tablet,5 mg,Hormonal / menstrual regulation,Prescription
+155,Insulin Glargine 100 IU/ml,Insulin Glargine,Injection,100 IU/ml,Diabetes management,Prescription
+156,Insulin Regular 40 IU/ml,Insulin Regular,Injection,40 IU/ml,Diabetes management,Prescription
+157,Empagliflozin 10 mg,Empagliflozin,Tablet,10 mg,Blood glucose management,Prescription
+158,Dapagliflozin 10 mg,Dapagliflozin,Tablet,10 mg,Blood glucose management,Prescription
+159,Teneligliptin 20 mg,Teneligliptin,Tablet,20 mg,Blood glucose management,Prescription
+160,Amlodipine 10 mg,Amlodipine,Tablet,10 mg,Blood pressure management,Prescription
+161,Telmisartan + Amlodipine,Telmisartan + Amlodipine,Tablet,40 mg + 5 mg,Blood pressure management,Prescription
+162,Metoprolol 25 mg,Metoprolol Succinate,Tablet,25 mg,Blood pressure / heart rate management,Prescription
+163,Metoprolol 50 mg,Metoprolol Succinate,Tablet,50 mg,Blood pressure / heart rate management,Prescription
+164,Nebivolol 5 mg,Nebivolol,Tablet,5 mg,Blood pressure management,Prescription
+165,Rosuvastatin 20 mg,Rosuvastatin,Tablet,20 mg,Cholesterol management,Prescription
+166,Atorvastatin + Ezetimibe,Atorvastatin + Ezetimibe,Tablet,10 mg + 10 mg,Cholesterol management,Prescription
+167,Pantoprazole 40 mg Injection,Pantoprazole,Injection,40 mg,Acid reflux (severe),Prescription
+168,Activated Charcoal,Activated Charcoal,Tablet,250 mg,Poisoning / bloating,OTC
+169,Dimethicone 40 mg,Dimethicone,Tablet,40 mg,Gas / bloating relief,OTC
+170,Saccharomyces Boulardii,Saccharomyces Boulardii,Capsule,250 mg,Diarrhoea / gut health,OTC
+171,Probiotics Capsule,Lactobacillus + Bifidobacterium blend,Capsule,standard,Gut health,OTC
+172,Drotaverine 80 mg,Drotaverine,Tablet,80 mg,Antispasmodic,OTC
+173,Hyoscine Butylbromide 10 mg,Hyoscine Butylbromide,Tablet,10 mg,Antispasmodic,OTC
+174,Diclofenac Spray,Diclofenac,Spray,1%,Topical pain relief,OTC
+175,Ketoprofen Gel 2.5%,Ketoprofen,Gel,2.5%,Topical pain relief,OTC
+176,Lidocaine 2% Gel,Lidocaine,Gel,2%,Local anaesthetic,Prescription
+177,Triamcinolone Dental Paste,Triamcinolone,Paste,0.1%,Oral ulcer treatment,OTC
+178,Benzydamine Mouthwash,Benzydamine,Mouthwash,0.15%,Mouth / throat pain relief,OTC
+179,Nystatin Mouth Paint,Nystatin,Oral drops,100000 IU/ml,Oral thrush,Prescription
+180,Azithromycin 250 mg,Azithromycin,Tablet,250 mg,Antibiotic,Prescription
+181,Cefixime 100 mg,Cefixime,Tablet,100 mg,Antibiotic,Prescription
+182,Ofloxacin 200 mg,Ofloxacin,Tablet,200 mg,Antibiotic,Prescription
+183,Levofloxacin 500 mg,Levofloxacin,Tablet,500 mg,Antibiotic,Prescription
+184,Nitrofurantoin 100 mg,Nitrofurantoin,Capsule,100 mg,Urinary tract infection,Prescription
+185,Trimethoprim 200 mg,Trimethoprim,Tablet,200 mg,Urinary tract infection,Prescription
+186,Fosfomycin 3 g,Fosfomycin,Sachet,3 g,Urinary tract infection,Prescription
+187,Ivermectin 12 mg,Ivermectin,Tablet,12 mg,Antiparasitic,Prescription
+188,Albendazole 400 mg,Albendazole,Tablet,400 mg,Antiparasitic,OTC
+189,Mebendazole 100 mg,Mebendazole,Tablet,100 mg,Antiparasitic,OTC
+190,Hydroxychloroquine 200 mg,Hydroxychloroquine,Tablet,200 mg,Autoimmune / antimalarial,Prescription
+191,Prednisolone 5 mg,Prednisolone,Tablet,5 mg,Anti-inflammatory / immune,Prescription
+192,Prednisolone 10 mg,Prednisolone,Tablet,10 mg,Anti-inflammatory / immune,Prescription
+193,Deflazacort 6 mg,Deflazacort,Tablet,6 mg,Anti-inflammatory / immune,Prescription
+194,Colchicine 0.5 mg,Colchicine,Tablet,0.5 mg,Gout management,Prescription
+195,Allopurinol 100 mg,Allopurinol,Tablet,100 mg,Gout / uric acid management,Prescription
+196,Allopurinol 300 mg,Allopurinol,Tablet,300 mg,Gout / uric acid management,Prescription
+197,Dexamethasone 0.5 mg,Dexamethasone,Tablet,0.5 mg,Anti-inflammatory,Prescription
+198,Methylprednisolone 4 mg,Methylprednisolone,Tablet,4 mg,Anti-inflammatory,Prescription
+199,Ranitidine 300 mg,Ranitidine,Tablet,300 mg,Acidity relief,OTC
+200,Pantoprazole + Levosulpiride,Pantoprazole + Levosulpiride,Capsule,40 mg + 75 mg,Acid reflux / gastroparesis,Prescription
