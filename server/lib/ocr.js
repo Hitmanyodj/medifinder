@@ -1,11 +1,34 @@
 // OCR via Google Gemini. The image stays in memory and is never saved.
-const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-3.0-flash';
-const GEMINI_URL = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent`;
+const BASE_URL = 'https://generativelanguage.googleapis.com/v1beta';
+let activeModel = process.env.GEMINI_MODEL || 'gemini-3-flash-preview';
 
 function detectMime(buffer) {
   if (buffer[0] === 0xff && buffer[1] === 0xd8) return 'image/jpeg';
   if (buffer.subarray(1, 4).toString() === 'PNG') return 'image/png';
   return 'image/webp';
+}
+
+async function discoverFlashModel(key) {
+  const res = await fetch(`${BASE_URL}/models`, { headers: { 'x-goog-api-key': key } });
+  if (!res.ok) return null;
+  const { models = [] } = await res.json();
+  const flash = models.find((m) =>
+    m.name?.includes('flash') &&
+    m.supportedGenerationMethods?.includes('generateContent') &&
+    !m.name.includes('2.5')
+  ) || models.find((m) =>
+    m.name?.includes('flash') &&
+    m.supportedGenerationMethods?.includes('generateContent')
+  );
+  return flash ? flash.name.replace(/^models\//, '') : null;
+}
+
+async function callGemini(model, key, body) {
+  return fetch(`${BASE_URL}/models/${model}:generateContent`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key },
+    body,
+  });
 }
 
 export async function readLines(buffer) {
@@ -23,25 +46,27 @@ export async function readLines(buffer) {
     '- If no medicines are visible, return [].',
   ].join('\n');
 
-  const res = await fetch(GEMINI_URL, {
-    method: 'POST',
-    headers: {
-      'Content-Type': 'application/json',
-      'x-goog-api-key': key,
+  const body = JSON.stringify({
+    contents: [{
+      parts: [
+        { text: prompt },
+        { inline_data: { mime_type: detectMime(buffer), data: buffer.toString('base64') } },
+      ],
+    }],
+    generationConfig: {
+      temperature: 0.1,
+      responseMimeType: 'application/json',
     },
-    body: JSON.stringify({
-      contents: [{
-        parts: [
-          { text: prompt },
-          { inline_data: { mime_type: detectMime(buffer), data: buffer.toString('base64') } },
-        ],
-      }],
-      generationConfig: {
-        temperature: 0.1,
-        responseMimeType: 'application/json',
-      },
-    }),
   });
+
+  let res = await callGemini(activeModel, key, body);
+  if (res.status === 404) {
+    const discovered = await discoverFlashModel(key);
+    if (discovered && discovered !== activeModel) {
+      activeModel = discovered;
+      res = await callGemini(activeModel, key, body);
+    }
+  }
 
   if (!res.ok) {
     const err = await res.json().catch(() => ({}));
