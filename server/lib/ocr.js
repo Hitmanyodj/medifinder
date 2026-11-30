@@ -1,5 +1,6 @@
-// OCR via Google Gemini (gemini-2.5-flash). The image stays in memory and is never saved.
-const GEMINI_URL = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent';
+// OCR via Google Gemini. The image stays in memory and is never saved.
+const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-3.0-flash';
+const GEMINI_URL = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent`;
 
 function detectMime(buffer) {
   if (buffer[0] === 0xff && buffer[1] === 0xd8) return 'image/jpeg';
